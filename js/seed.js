@@ -62,6 +62,7 @@ export const SEED_EXTRAS = [
       ['Hip Abductor Machine', 'Machine'],
       ['Leg Extension Machine', 'Machine'],
       ['Lying Leg Curl', 'Machine'],
+      ['Standing Hip Abductor', 'Machine'],
     ],
   },
   {

@@ -104,7 +104,7 @@ Workout        { id, title, notes, position, updatedAt }
 **Day 5 – Arms & Core:** Dumbbell Hammer Curls, EZ-Bar Preacher Curls (Focus), Overhead Cable Tricep Extension, Assisted Dips, Cable Crunch
 
 **Extras groups:**
-- Leg accessories: Hip Abductor Machine, Leg Extension Machine, Lying Leg Curl
+- Leg accessories: Hip Abductor Machine, Leg Extension Machine, Lying Leg Curl, Standing Hip Abductor
 - Chest & shoulder accessories: Cable Chest Fly, Dumbbell Lateral Raise
 - Back & core accessories: Farmer's Carries
 
